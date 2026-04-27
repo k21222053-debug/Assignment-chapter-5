@@ -1,0 +1,39 @@
+   body{
+            background-image: url(kowther.jpg);
+            background-repeat: no-repeat;
+            background-repeat: repeat-x;
+            background-repeat: repeat-y;
+            background-repeat: no-repeat;
+            background-size: cover;
+            color: pink;
+        }
+        footer{
+            background-color: rgb(620, 8, 77);
+            color: white;
+            text-align: center;
+        }
+        .maqayad{
+            background-color: rgb(61, 113, 3113);
+            color: #000;
+            text-align: center;
+        }
+        .home{
+            background-color: rgb(478,44,66);
+            color: aliceblue;
+            text-align: center;
+        }
+        #h2{
+            background-color: rgb(1817, 890, 255);
+            color: white;
+            text-align: center;
+        }
+        #contact{
+            background-color: burlywood;
+            color: #000;
+            text-align: center;
+        }
+        .about{
+            background-color: sandybrown;
+            color: #007;
+            text-align: center;
+        }
